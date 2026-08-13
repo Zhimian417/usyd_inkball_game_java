@@ -1,0 +1,26 @@
+{
+  "levels": [
+    {
+      "layout": "level1.txt",
+      "time": 180,
+      "spawn_interval": 4,
+      "score_increase_from_hole_capture_modifier": 1.0,
+      "score_decrease_from_wrong_hole_modifier": 1.0,
+      "balls": ["orange", "blue", "green", "yellow", "grey", "orange", "blue"]
+    }
+  ],
+  "score_increase_from_hole_capture": {
+    "grey": 70,
+    "orange": 50,
+    "blue": 50,
+    "green": 50,
+    "yellow": 50
+  },
+  "score_decrease_from_wrong_hole": {
+    "grey": 0,
+    "orange": 25,
+    "blue": 25,
+    "green": 25,
+    "yellow": 25
+  }
+}
