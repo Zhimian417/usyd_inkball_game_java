@@ -80,7 +80,7 @@ Make sure Java is installed, then run the project using the included Gradle wrap
 ### macOS / Linux
 
 ```bash
-./gradlew run
+./gradle run
 ```
 
 ### Windows
